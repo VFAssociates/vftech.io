@@ -311,3 +311,31 @@
     labelTheme();
   })();
 })();
+
+/* Testimonials strip: the arrows step one card; the strip itself scrolls and snaps natively. */
+(function () {
+  Array.prototype.forEach.call(document.querySelectorAll('.tm'), function (sect) {
+    var track = sect.querySelector('.tm-track');
+    var btns = sect.querySelectorAll('.tm-btn');
+    if (!track || !btns.length) return;
+    function step() {
+      var card = track.querySelector('.tm-card');
+      return card ? card.getBoundingClientRect().width + parseFloat(getComputedStyle(track).columnGap || 0) : track.clientWidth;
+    }
+    function sync() {
+      var max = track.scrollWidth - track.clientWidth - 2;
+      Array.prototype.forEach.call(btns, function (b) {
+        b.disabled = b.getAttribute('data-tm') === '-1' ? track.scrollLeft <= 2 : track.scrollLeft >= max;
+      });
+    }
+    Array.prototype.forEach.call(btns, function (b) {
+      b.addEventListener('click', function () {
+        var calm = document.documentElement.classList.contains('motion-paused') || matchMedia('(prefers-reduced-motion: reduce)').matches;
+        track.scrollBy({ left: step() * Number(b.getAttribute('data-tm')), behavior: calm ? 'auto' : 'smooth' });
+      });
+    });
+    track.addEventListener('scroll', sync, { passive: true });
+    window.addEventListener('resize', sync);
+    sync();
+  });
+})();

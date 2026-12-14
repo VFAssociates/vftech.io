@@ -58,3 +58,24 @@ a.logo-tile:focus-visible{outline:2px solid var(--blueline);outline-offset:3px}
   .marquee-track{animation:none;flex-wrap:wrap;justify-content:center}
   .marquee-track[aria-hidden="true"]{display:none}
 }
+
+/* ---- testimonials: one row of quote cards the visitor scrolls sideways (snap); arrows step a card at a time ---- */
+.tm-head{display:flex;align-items:flex-end;justify-content:space-between;gap:var(--s4);margin-bottom:var(--s5)}
+.tm-head h2{margin:var(--s2) 0 0}
+.tm-nav{display:flex;gap:var(--s2);flex:none}
+.tm-btn svg{width:18px;height:12px}
+.tm-btn[disabled]{opacity:.35;cursor:default}
+.tm-track{display:flex;gap:var(--s5);margin:0;padding:0 0 var(--s3);list-style:none;overflow-x:auto;
+  scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:thin;scrollbar-color:var(--rule-strong) transparent}
+.tm-track:focus-visible{outline:2px solid var(--blueline);outline-offset:3px}
+.tm-card{flex:0 0 min(86%,520px);scroll-snap-align:start;border:1px solid var(--rule-strong);background:var(--sheet)}
+.tm-card figure{display:flex;flex-direction:column;gap:var(--s3);height:100%;margin:0;padding:var(--s4) var(--s5) var(--s4)}
+.tm-stars{color:var(--blueline);font-size:var(--t1);line-height:1;letter-spacing:.12em}
+.tm-card blockquote{margin:0;flex:1}
+.tm-card blockquote p{margin:0;font-size:var(--t0);line-height:1.55}
+.tm-card blockquote p::before{content:"\201C"}
+.tm-card blockquote p::after{content:"\201D"}
+.tm-card figcaption{display:grid;gap:2px;padding-top:var(--s3);border-top:1px solid var(--rule)}
+.tm-card figcaption strong{font-family:var(--f-display);font-size:var(--t0)}
+.tm-card figcaption span{font:var(--t-1)/1.4 var(--f-note);color:var(--graphite)}
+@media (max-width:560px){.tm-card figure{padding:var(--s4)}}

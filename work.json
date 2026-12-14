@@ -34,6 +34,17 @@
       "host": "ggtrading.io"
     },
     {
+      "id": "tegex",
+      "group": "sites",
+      "featured": false,
+      "name": "TEGEX Government Solutions",
+      "kind": "Company website",
+      "where": "Government services · Venice, Florida",
+      "blurb": "A capabilities site for a veteran-owned small business providing security, administrative and facility services to federal, state and local government.",
+      "url": "https://tegexgov.com/",
+      "host": "tegexgov.com"
+    },
+    {
       "id": "cookiechain",
       "group": "sites",
       "featured": false,
