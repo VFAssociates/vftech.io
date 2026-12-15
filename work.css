@@ -79,3 +79,23 @@ a.logo-tile:focus-visible{outline:2px solid var(--blueline);outline-offset:3px}
 .tm-card figcaption strong{font-family:var(--f-display);font-size:var(--t0)}
 .tm-card figcaption span{font:var(--t-1)/1.4 var(--f-note);color:var(--graphite)}
 @media (max-width:560px){.tm-card figure{padding:var(--s4)}}
+
+/* ---- pricing boxes (home page, below the testimonials): three across, then one wide box for project work ---- */
+.pr-head{margin-bottom:var(--s5);max-width:62ch}
+.pr-head h2{margin:var(--s2) 0 var(--s3)}
+.pr-grid{display:grid;gap:var(--s4);grid-template-columns:repeat(4,1fr)}
+@media (max-width:1180px){.pr-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.pr-grid{grid-template-columns:1fr}}
+.pr-box{display:flex;flex-direction:column;gap:var(--s3);padding:var(--s4) var(--s4) var(--s5);border:1px solid var(--rule-strong);background:var(--sheet)}
+.pr-box--mark{border-color:var(--ink);box-shadow:inset 0 3px 0 var(--blueline)}
+.pr-box .note{color:var(--blueline)}
+.pr-box h3{margin:0;font-family:var(--f-display);font-size:var(--t2);line-height:1.15}
+.pr-price{margin:0;display:flex;align-items:baseline;flex-wrap:wrap;gap:var(--s2);padding-bottom:var(--s3);border-bottom:1px solid var(--rule)}
+.pr-price strong{font-family:var(--f-display);font-size:var(--t4);line-height:1}
+.pr-price span{font:var(--t-1)/1.3 var(--f-note);color:var(--graphite)}
+.pr-lede{margin:0;font-size:var(--t0);line-height:1.45}
+.pr-list{margin:0;padding:0;list-style:none;display:grid;gap:var(--s2);font-size:var(--t-1);line-height:1.45;color:var(--graphite)}
+.pr-list li{position:relative;padding-left:var(--s4)}
+.pr-list li::before{content:"";position:absolute;left:0;top:.42em;width:9px;height:7.8px;background:var(--blueline);clip-path:polygon(0 0,100% 0,50% 100%)}
+.pr-foot{margin:auto 0 0;padding-top:var(--s3);font:var(--t-1)/1.45 var(--f-note);color:var(--graphite)}
+.pr-more{margin:var(--s4) 0 0;font-size:var(--t-1);color:var(--graphite)}
