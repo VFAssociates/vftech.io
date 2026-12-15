@@ -22,7 +22,7 @@
 <meta name="twitter:description" content="Website rebuilds and platform migrations: move off a platform you don’t own, onto one you do. Five pricing tiers from $3,500 fixed, and monthly plans from $350 covering hosting, security, backups and availability.">
 <meta name="twitter:image" content="https://vftech.io/social/vftech-card.jpg">
 <script>try{var t=localStorage.getItem('vftech-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
-<link rel="stylesheet" href="styles.css?v=37">
+<link rel="stylesheet" href="styles.css?v=38">
 <style>
 /* websites.html only: tokens and φ/Fibonacci values only */
 /* what every tier includes */
@@ -63,15 +63,15 @@
   .plans .yes::before{margin-right:var(--s1)}
 }
 </style>
-<link rel="stylesheet" href="fonts.css?v=37">
-<link rel="stylesheet" href="typography.css?v=37">
-<link rel="stylesheet" href="layout.css?v=37">
-<link rel="stylesheet" href="extras.css?v=37">
-<link rel="stylesheet" href="signature.css?v=37">
-<link rel="stylesheet" href="guide-widget.css?v=37">
-<link rel="stylesheet" href="services.css?v=37">
+<link rel="stylesheet" href="fonts.css?v=38">
+<link rel="stylesheet" href="typography.css?v=38">
+<link rel="stylesheet" href="layout.css?v=38">
+<link rel="stylesheet" href="extras.css?v=38">
+<link rel="stylesheet" href="signature.css?v=38">
+<link rel="stylesheet" href="guide-widget.css?v=38">
+<link rel="stylesheet" href="services.css?v=38">
 <link rel="stylesheet" href="work.css">
-<link rel="stylesheet" href="motion.css?v=37">
+<link rel="stylesheet" href="motion.css?v=38">
 </head>
 <body class="layout-drafting">
 <a class="skip" href="#main">Skip to content</a>
@@ -263,35 +263,48 @@
       <div>
         <div class="prose">
           <p class="lead">One fee covers hosting, security, backups and availability. No separate hosting bills, and no second vendor for you to manage.</p>
-          <p>You get faster turnaround than a traditional agency at a comparable price. Standard and Priority add the AI update assistant, so the changes you shouldn’t need to call about become self-service, with a human approving every change before it goes live.</p>
+          <p>You get faster turnaround than a traditional agency at a comparable price. Every plan includes the AI update assistant, so the changes you shouldn’t need to call about become self-service, with a human approving every change before it goes live.</p>
           <p><a class="textlink" href="ai.html">What the assistant can and can’t touch <svg viewBox="0 0 26 12" aria-hidden="true" focusable="false"><path d="M0 6h24M18.8.8 24.8 6 18.8 11.2"/></svg></a></p>
         </div>
 
-        <div class="table-wrap plans-wrap" role="region" tabindex="0" aria-label="Monthly plans compared">
-          <table class="sched plans" role="table">
-            <caption>Monthly plans compared</caption>
-            <colgroup><col class="c-feat"><col><col><col></colgroup>
-            <thead role="rowgroup">
-              <tr role="row"><td class="corner" role="cell"></td><th scope="col" role="columnheader">Essentials</th><th scope="col" role="columnheader">Standard</th><th scope="col" role="columnheader">Priority</th></tr>
-            </thead>
-            <tbody role="rowgroup">
-              <tr class="fee" role="row"><th scope="row" role="rowheader">Monthly</th><td class="price" role="cell">$350</td><td class="price" role="cell">$750</td><td class="price" role="cell">$1,500</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Hosting, domain, SSL, backups</th><td class="yes" role="cell">Yes</td><td class="yes" role="cell">Yes</td><td class="yes" role="cell">Yes</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Uptime monitoring</th><td class="yes" role="cell">Yes</td><td class="yes" role="cell">Yes</td><td class="yes" role="cell">Yes</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Security and dependency updates</th><td class="yes" role="cell">Yes</td><td class="yes" role="cell">Yes</td><td class="yes" role="cell">Yes</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">AI update assistant</th><td class="dash" role="cell"><span aria-hidden="true">—</span><span class="vh">Not included</span></td><td class="yes" role="cell">Yes</td><td class="yes" role="cell">Yes</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Changes handled by us</th><td role="cell"><span class="num">1</span> hr/mo</td><td role="cell"><span class="num">3</span> hrs/mo</td><td role="cell"><span class="num">8</span> hrs/mo</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Response time</th><td role="cell">3 business days</td><td role="cell">Next business day</td><td role="cell">4 business hours</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Traffic and lead report</th><td class="dash" role="cell"><span aria-hidden="true">—</span><span class="vh">Not included</span></td><td role="cell">Monthly</td><td role="cell">Monthly</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Search and content work</th><td class="dash" role="cell"><span aria-hidden="true">—</span><span class="vh">Not included</span></td><td class="dash" role="cell"><span aria-hidden="true">—</span><span class="vh">Not included</span></td><td role="cell">Quarterly</td></tr>
-            </tbody>
-          </table>
-        </div>
+        <!-- plans:start (generated from scripts/pricing.mjs; edit that file, not this block) -->
+        <div class="pr-grid pr-grid--two">
+        <article class="pr-box">
+          <span class="note">then $0 per month</span>
+          <h3>Website only</h3>
+          <p class="pr-price"><strong class="num">$750</strong> <span>one-time payment</span></p>
+          <p class="pr-lede">A basic, custom-designed, modern, high-quality website that you own end to end.</p>
+          <ul class="pr-list"><li>A complete website built for you and your business, coded from the ground up</li><li>Your phone numbers and email addresses, one tap to call or write</li><li>CAPTCHA built in to cut down on spam</li><li>Free hosting, with no monthly bill</li><li>Your custom domain parked there for as long as you like</li><li>No back-end features: no forms, accounts or payments, and no customer or admin portal*</li></ul>
+          <p class="pr-foot">* All of these are available. Ask us about adding them.</p>
+        </article>
+        <article class="pr-box">
+          <span class="note">ongoing care</span>
+          <h3>Essentials</h3>
+          <p class="pr-price"><strong class="num">$350</strong> <span>per month</span></p>
+          <p class="pr-lede">We keep the site running and make the changes for you.</p>
+          <ul class="pr-list"><li>Hosting, domain and SSL managed for you</li><li>Daily backups, kept for 30 days</li><li>Uptime monitoring, security and dependency updates</li><li>1 hour of changes each month</li><li>A reply within 3 business days or sooner</li><li>Your client portal, with an AI update assistant that makes simple changes for you</li></ul>
+        </article>
+        <article class="pr-box pr-box--mark">
+          <span class="note">recommended</span>
+          <h3>Standard</h3>
+          <p class="pr-price"><strong class="num">$750</strong> <span>per month</span></p>
+          <p class="pr-lede">Everything in Essentials, with faster replies and more of our time.</p>
+          <ul class="pr-list"><li>3 hours of changes each month</li><li>A reply by the next business day or sooner</li><li>AI update assistant for your own edits</li><li>More complex changes handled by our team</li><li>Monthly traffic and lead reports</li><li>Third-party service costs included, up to $100 per month</li></ul>
+        </article>
+        <article class="pr-box">
+          <span class="note">everything included</span>
+          <h3>Priority</h3>
+          <p class="pr-price"><strong class="num">$1,500</strong> <span>per month</span></p>
+          <p class="pr-lede">Everything in Standard, plus real working time and emergency response.</p>
+          <ul class="pr-list"><li>8 hours of work each month, for changes, new features or other projects</li><li>Those 8 hours are worth $2,000 at our standard rate</li><li>Unused hours can be saved up for as long as 3 months</li><li>Emergency response: typically within an hour, never later than 6 hours</li><li>AI assistant and our team, both on call for you</li><li>SEO and analytics, with connections for ads, search and AI optimization, including Google Ads, Bing Ads and Apple</li></ul>
+        </article>
+      </div>
+        <!-- plans:end -->
 
         <h3 class="sub">Plan terms</h3>
         <dl class="ledger">
           <div><dt>Term</dt><dd>Plans attached to a build start with a 12‑month initial term, then run month-to-month with 30 days’ notice.</dd></div>
-          <div><dt>Hours</dt><dd>Your included hours don’t roll over from month to month.</dd></div>
+          <div><dt>Hours</dt><dd>Included hours don’t roll over from month to month, except on Priority, where unused hours can be saved up for as long as 3 months.</dd></div>
           <div><dt>Overage</dt><dd>Work beyond your plan’s hours is billed at our standard rates, available on request, and always quoted before work starts.</dd></div>
           <div><dt>Leaving</dt><dd>No exit fee, no data-release charge, and no notice period beyond the 30 days. <a href="process.html#exit">Read the exit terms in full</a>.</dd></div>
         </dl>
@@ -432,15 +445,15 @@
     </div>
   </div>
 </footer>
-<script src="site.js?v=37"></script>
-<script src="extras.js?v=37"></script>
-<script src="signature.js?v=37"></script>
-<script src="services-config.js?v=37" defer></script>
-<script src="service-catalog.js?v=37" defer></script>
-<script src="guide-engine.js?v=37" defer></script>
-<script src="guide-knowledge.js?v=37" defer></script>
-<script src="guide-widget.js?v=37" defer></script>
-<script src="services.js?v=37" defer></script>
-<script src="motion-loader.js?v=37" defer data-vf-motion-suite data-motion-options="{&quot;name&quot;:&quot;Drafting&quot;,&quot;distance&quot;:12,&quot;duration&quot;:0.48,&quot;stagger&quot;:0.03,&quot;magnet&quot;:2,&quot;beam&quot;:false}"></script>
+<script src="site.js?v=38"></script>
+<script src="extras.js?v=38"></script>
+<script src="signature.js?v=38"></script>
+<script src="services-config.js?v=38" defer></script>
+<script src="service-catalog.js?v=38" defer></script>
+<script src="guide-engine.js?v=38" defer></script>
+<script src="guide-knowledge.js?v=38" defer></script>
+<script src="guide-widget.js?v=38" defer></script>
+<script src="services.js?v=38" defer></script>
+<script src="motion-loader.js?v=38" defer data-vf-motion-suite data-motion-options="{&quot;name&quot;:&quot;Drafting&quot;,&quot;distance&quot;:12,&quot;duration&quot;:0.48,&quot;stagger&quot;:0.03,&quot;magnet&quot;:2,&quot;beam&quot;:false}"></script>
 </body>
 </html>
