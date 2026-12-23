@@ -36,7 +36,7 @@
     {
       "id": "tegex",
       "group": "sites",
-      "featured": false,
+      "featured": true,
       "name": "TEGEX Government Solutions",
       "kind": "Company website",
       "where": "Government services · Venice, Florida",

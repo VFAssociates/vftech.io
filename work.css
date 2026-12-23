@@ -5,7 +5,10 @@
 .wk-grid{display:grid;gap:var(--s5);grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr))}
 .wk-grid--feature{grid-template-columns:1.618fr 1fr}
 .wk-grid--feature>.wk-card:first-child{grid-row:span 2}
-.wk-grid--feature>.wk-card:first-child .wk-shot{flex:1;aspect-ratio:auto;min-height:280px}
+/* an even number of featured cards sits as equal pairs: no tall lead card */
+.wk-grid--even{grid-template-columns:1fr 1fr}
+.wk-grid--even>.wk-card:first-child{grid-row:auto}
+.wk-grid--even>.wk-card:first-child .wk-shot{flex:none;aspect-ratio:16/10;min-height:0}
 @media (max-width:860px){.wk-grid--feature{grid-template-columns:1fr}.wk-grid--feature>.wk-card:first-child{grid-row:auto}
   .wk-grid--feature>.wk-card:first-child .wk-shot{flex:none;aspect-ratio:16/10;min-height:0}}
 
